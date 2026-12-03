@@ -444,6 +444,83 @@ a:hover {
   max-width: 400px;
 }
 
+/* Contact & Social Section */
+.contact-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  margin-top: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-email-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.email-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--accent-blue);
+  color: var(--primary);
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(37,99,235,0.2);
+  font-size: 0.98rem;
+}
+
+.btn-ig-chat {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  color: #ffffff !important;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 4px 12px rgba(220,39,67,0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-ig-chat:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(220,39,67,0.4);
+  color: #ffffff;
+}
+
+.social-grid {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ffffff;
+  color: var(--text-dark);
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+
+.social-btn:hover {
+  background-color: var(--accent-blue);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
 .footer-col h4 {
   color: #ffffff;
   font-size: 1rem;
